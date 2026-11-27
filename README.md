@@ -1,1 +1,0 @@
-# clinica-cao-feliz-java
